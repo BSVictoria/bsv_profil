@@ -191,6 +191,31 @@ footer .wrap{border-top:1px solid #3B4A3F;padding-top:24px;display:flex;justify-
 .done li{font-size:.9rem;color:#D3DBCF;border:1px solid #3F5043;border-radius:999px;padding:5px 13px}
 @media (max-width:960px){.done{margin-left:0}}
 @media (max-width:720px){.ideas{grid-template-columns:1fr}.idea .since{position:static;display:inline-block;margin-bottom:10px}}
+
+#vezetokent{padding-top:24px}
+.lstats{list-style:none;margin:0 0 40px 364px;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.lstats li{background:var(--paper);border-radius:22px 22px 22px 6px;padding:18px 18px 20px;min-width:0}
+.lstats b{display:block;font-family:var(--serif);font-weight:400;font-size:2rem;line-height:1.05;color:var(--e);font-variation-settings:"SOFT" 100}
+.lstats span{display:block;margin-top:6px;color:var(--muted);font-size:.92rem;line-height:1.4}
+.projects{list-style:none;margin:0 0 0 364px;padding:0;display:grid;grid-template-columns:1fr 1fr;column-gap:40px}
+.projects li{padding:14px 0 14px 22px;border-top:1px solid var(--line);position:relative}
+.projects li::before{content:"";position:absolute;left:0;top:1.35em;width:9px;height:9px;border-radius:50% 50% 50% 0;background:var(--e);opacity:.8;transform:rotate(-45deg)}
+.projects b{display:block;font-weight:600;line-height:1.35}
+.projects span{display:block;color:var(--muted);font-size:.95rem;line-height:1.45;margin-top:2px}
+@media (max-width:960px){.lstats,.projects{margin-left:0}.lstats{grid-template-columns:1fr 1fr}}
+@media (max-width:720px){.projects{grid-template-columns:1fr}.lstats b{font-size:1.6rem}}
+
+.named{display:grid;grid-template-columns:1.25fr 1fr .8fr;gap:28px;align-items:start}
+.ngroup{background:var(--bg);border-radius:6px 28px 28px 28px;padding:26px 26px 14px}
+.ngroup h3{font-size:1.4rem;color:var(--c);margin-bottom:6px}
+.ngroup ul{list-style:none;margin:0;padding:0}
+.ngroup li{padding:14px 0 14px 18px;border-top:1px solid var(--line);position:relative}
+.ngroup li:first-child{border-top:0}
+.ngroup li::before{content:"";position:absolute;left:0;top:1.3em;width:8px;height:8px;border-radius:50%;background:var(--c)}
+.ngroup b{font-weight:600;line-height:1.35}
+.ngroup em{font-style:normal;font-size:.84rem;color:var(--c);margin-left:8px;white-space:nowrap}
+.ngroup span{display:block;color:var(--muted);font-size:.94rem;line-height:1.5;margin-top:3px}
+@media (max-width:960px){.named{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -200,10 +225,10 @@ footer .wrap{border-top:1px solid #3B4A3F;padding-top:24px;display:flex;justify-
     <a class="me" href="#top">Berberovics-Sóvári Viktória</a>
     <ul>
       <li><a href="#miben">Miben segítek</a></li>
+      <li><a href="#vezetokent">Vezetőként</a></li>
       <li><a href="#eredmenyek">Eredmények</a></li>
       <li><a href="#otletek">Ötletek</a></li>
       <li><a href="#palya">Szakmai út</a></li>
-      <li><a href="#kozosseg">Közösség</a></li>
       <li><a href="#kapcsolat">Kapcsolat</a></li>
     </ul>
   </div>
@@ -215,13 +240,13 @@ footer .wrap{border-top:1px solid #3B4A3F;padding-top:24px;display:flex;justify-
   <canvas id="weave" aria-hidden="true"></canvas>
   <div class="wrap">
     <div>
-      <p class="role">Létesítménygazdálkodási szakértő, szakmai közösségek építője</p>
+      <p class="role">Senior facility manager, szakmai közösségek építője</p>
       <h1>Összekötöm az embereket, az épületeket és a rendszereket.</h1>
       <p class="motto">Fenntartható működést tervezek: <span class="s">szoftverben</span>, <span class="e">épületben</span> és <span class="k">közösségben</span>.</p>
       <p class="lead">Tizenhat éve dolgozom a létesítménygazdálkodásban. Az épületüzemeltetés gyakorlatából érkeztem, ma CAFM/IWMS rendszereket vezetek be. Közben mindig ugyanazt csináltam: összehoztam azokat, akiknek együtt kell működniük. Megrendelőt és szolgáltatót, mérnököt és informatikust, szakmai szervezetet és döntéshozót.</p>
       <div class="cta">
         <a class="btn primary" href="#kapcsolat">Kapcsolatfelvétel</a>
-        <a class="btn ghost" href="https://bsvcv.vercel.app/cv.pdf" target="_blank" rel="noopener">Önéletrajz letöltése</a>
+        <a class="btn ghost" href="cv.pdf" target="_blank" rel="noopener">Önéletrajz letöltése</a>
       </div>
     </div>
     <figure class="portrait">
@@ -281,33 +306,62 @@ footer .wrap{border-top:1px solid #3B4A3F;padding-top:24px;display:flex;justify-
   </div>
 </section>
 
+<section id="vezetokent" data-thread="e">
+  <div class="wrap">
+    <div class="head">
+      <h2>Vezetőként</h2>
+      <p>Hat évig üzemeltetési projektvezetőként egyszerre 15–20 projektből álló portfóliót vittem: erőművet, metrót, bevásárlóközpontokat, irodaházakat és országos hálózatokat. Minden projekten saját létesítménygazdálkodó csapattal, és mindenhol beruházásokkal, felújításokkal együtt.</p>
+    </div>
+    <ul class="lstats">
+      <li><b>30–50 fő</b><span>saját csapat egyidejű vezetése</span></li>
+      <li><b>~150</b><span>alvállalkozói csoport koordinálása egyszerre</span></li>
+      <li><b>15–20</b><span>projekt a portfólióban, ipari létesítményektől irodaházakig</span></li>
+      <li><b>~30 fő</b><span>csapat ügyvezetőként, önkéntesekkel együtt</span></li>
+    </ul>
+    <ul class="projects">
+      <li><b>Dunamenti Erőmű</b><span>5 fős kazángépész csapat; Százhalombatta városfűtéséért feleltünk</span></li>
+      <li><b>M4-es metró</b><span>12 fős karbantartó csapat az átadás előtti üzemeltetésben</span></li>
+      <li><b>GDF Suez</b><span>kb. 50 alvállalkozó és egy 8 fős projektcsapat vezetése</span></li>
+      <li><b>UPC és Euronics</b><span>országos mobil csapatok és országos alvállalkozói bázis felépítése</span></li>
+      <li><b>Market Central és Millpark irodaház</b><span>helyszíni létesítményfelelős és karbantartó kollégák irányítása</span></li>
+      <li><b>Beruházások és felújítások</b><span>a portfólió minden projektjén, a legnagyobbak ipari ingatlanokon és bevásárlóközpontokban</span></li>
+    </ul>
+  </div>
+</section>
 <svg class="wave to-alt" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0,32 C180,6 360,6 540,28 C720,50 900,54 1080,30 C1260,8 1380,14 1440,24 L1440,60 L0,60 Z"/></svg><section class="alt" id="eredmenyek" data-thread="all">
   <div class="wrap">
     <div class="head">
-      <h2>Amire büszke vagyok</h2>
-      <p>Néhány eredmény, amelyben a három terület összeér: emberek, szervezetek és adatok egy közös cél érdekében.</p>
+      <h2>Ami a nevemhez köthető</h2>
+      <p>Projektek, kiadványok, közösségek és vállalkozások, amelyek létrejöttéhez vagy működéséhez jelentősen hozzátettem.</p>
     </div>
-    <div class="results">
-      <article class="result" style="--c:var(--szoftver)">
-        <span class="tag"><i></i>LEO Benchmarking munkacsoport</span>
-        <h3>A hazai FM-adattár</h3>
-        <p>Projektvezetőként vezettem a mesterséges intelligenciával támogatott adatrendszer fejlesztését az ötlettől a megvalósításig. A mintegy <span class="num">1500</span> épület adatait kezelő alkalmazás a benchmark-kötetek előkészítési idejét <span class="num">két évről hat hónapra</span> csökkenti. Az FM Benchmarking I–V. kötetek társszerzője vagyok.</p>
-      </article>
-      <article class="result" style="--c:var(--kozosseg)">
-        <span class="tag"><i></i>LEO, 2026-tól</span>
-        <h3>Új munkacsoport a stratégiai üzemeltetésért</h3>
-        <p>Győri Gyulával 2026-ban alapítottuk a Stratégiai és értékalapú üzemeltetés munkacsoportot, hogy az üzemeltetést stratégiai szintre emeljük. Eredménye a MÉRTÉK rendszer, az üzemeltetés minőségét mérő módszertan, valamint az etikus üzemeltetés kézikönyve.</p>
-      </article>
-      <article class="result" style="--c:var(--epulet)">
-        <span class="tag"><i></i>Közszféra</span>
-        <h3>Országos kórházüzemeltetés</h3>
-        <p>A Közbeszerzési és Ellátási Főigazgatóság rendszerében <span class="num">230</span> kórházi telephely FM-folyamatait támogatjuk, <span class="num">5000</span> bejelentővel. A Semmelweis Egyetem Szent Rókus Kórházában a teljes FM-folyamatot átvilágítottam. Emellett több nagy pályaudvar takarítási folyamatait is szoftveresen támogatjuk.</p>
-      </article>
-      <article class="result" style="--c:var(--kozosseg)">
-        <span class="tag"><i></i>PET Kupa Egyesület</span>
-        <h3>Az I. Marosi PET Kupa</h3>
-        <p>A folyóink hulladékmentesítéséért dolgozó egyesületben főszervezőként és versenyigazgatóként vezettem az első marosi versenyt, és 2021 és 2023 között a Szemléletformálás és oktatás munkacsoportot is én vezettem.</p>
-      </article>
+    <div class="named">
+      <div class="ngroup" style="--c:var(--s)">
+        <h3>A szakmában</h3>
+        <ul>
+          <li><b>FM-adattár</b><span>Projektvezetőként vezettem a LEO mesterséges intelligenciával támogatott adattárának fejlesztését. Mintegy 1500 épület adatai, a benchmark-kötetek előkészítése két évről hat hónapra rövidül.</span></li>
+          <li><b>FM Benchmarking I–V.</b><span>A LEO benchmark-köteteinek társszerzője vagyok.</span></li>
+          <li><b>LEO 310 BIM-ajánlás</b><em>v1.0 · 2025, v2.0 · 2026</em><span>A BIM-alapú üzemeltetési adatátadás ajánlásának mindkét kiadásán dolgoztam.</span></li>
+          <li><b>Stratégiai és értékalapú üzemeltetés munkacsoport</b><em>2026</em><span>Győri Gyulával alapítottuk és szerveztük meg. Eredménye a MÉRTÉK módszertan és az etikus üzemeltetés kézikönyve.</span></li>
+          <li><b>Önkéntesként a LEO-ban</b><em>2014 óta</em><span>Munkacsoporti munka, előadások és panelbeszélgetések a szövetség rendezvényein.</span></li>
+        </ul>
+      </div>
+      <div class="ngroup" style="--c:var(--k)">
+        <h3>Közösségben</h3>
+        <ul>
+          <li><b>I. Marosi PET Kupa</b><span>Főszervezőként és versenyigazgatóként vezettem az első marosi folyómentő versenyt.</span></li>
+          <li><b>Önkéntesként a PET Kupában</b><em>2019 óta</em><span>Folyómentő, projektkoordinátor, a versenyeken önkéntesek koordinálása, 2021 és 2023 között a Szemléletformálás és oktatás munkacsoport vezetője.</span></li>
+          <li><b>Élő adventi naptár, Nyírtelek</b><em>negyedik éve</em><span>Minden decemberi nap egy újabb kivilágított ablak és egy vers a faluban.</span></li>
+          <li><b>Spuri jótékonysági futás</b><span>Az I. és a II. futás társszervezője voltam.</span></li>
+          <li><b>TED-nagykövet</b><span>Országosan egy időben, közös témára szervezett beszélgetős estéket hoztam létre helyben.</span></li>
+        </ul>
+      </div>
+      <div class="ngroup" style="--c:var(--e)">
+        <h3>Vállalkozóként</h3>
+        <ul>
+          <li><b>Garbhadípa Akadémia, Budapest</b><span>A nulláról építettem fel egy mintegy 30 fős csapattal, önkéntesekkel együtt. A szervezéstől az önkéntesek koordinálásáig minden szerepét egyszerre vittem.</span></li>
+          <li><b>Energiaközpont, Nyíregyháza</b><span>Természetgyógyász központot működtettem.</span></li>
+        </ul>
+      </div>
     </div>
   </div>
 </section>
@@ -322,7 +376,7 @@ footer .wrap{border-top:1px solid #3B4A3F;padding-top:24px;display:flex;justify-
     <div class="ideas">
       <article class="idea" style="--c:#7FB0CC">
         <span class="since">2022 óta</span>
-        <h3>Nemzeti FM-adattárház</h3>
+        <h3>Közös adattár az egész szakmának</h3>
         <p class="what">A hazai épületek üzemeltetési adatai egy helyen, egységes szerkezetben, összehasonlíthatóan.</p>
         <p class="why"><b>A cél:</b> a döntések tényeken alapuljanak, és a megrendelő, a szolgáltató és a döntéshozó ugyanazokat a számokat lássa.</p>
       </article>
@@ -362,43 +416,7 @@ footer .wrap{border-top:1px solid #3B4A3F;padding-top:24px;display:flex;justify-
   </div>
 </section>
 
-<svg class="wave to-alt" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0,32 C180,6 360,6 540,28 C720,50 900,54 1080,30 C1260,8 1380,14 1440,24 L1440,60 L0,60 Z"/></svg><section class="alt" id="kozosseg" data-thread="k">
-  <div class="wrap">
-    <div class="head">
-      <h2>Közösségben</h2>
-      <p>Hiszem, hogy közösség nélkül nincs túlélés. Ezért a szakmán belül és azon túl is szervezek, mozgósítok és szemléletet formálok.</p>
-    </div>
-    <div class="groups">
-      <div class="group">
-        <h3>LEO szakmai szövetség</h3>
-        <p class="since">2014 óta</p>
-        <ul>
-          <li>Stratégiai és értékalapú üzemeltetés munkacsoport: alapító társvezető</li>
-          <li>Benchmarking munkacsoport: kötetek társszerzője, az Adattár projektvezetője</li>
-          <li>PropTech munkacsoport: a LEO 310 BIM-ajánlás kidolgozása</li>
-        </ul>
-      </div>
-      <div class="group">
-        <h3>PET Kupa Egyesület</h3>
-        <p class="since">2019 óta</p>
-        <ul>
-          <li>Folyómentő és projektkoordinátor</li>
-          <li>A Szemléletformálás és oktatás munkacsoport vezetője (2021–2023)</li>
-          <li>A Vállalati kapcsolatok munkacsoport tagja (2021–2025)</li>
-        </ul>
-      </div>
-      <div class="group">
-        <h3>Helyi és önkéntes</h3>
-        <p class="since">a munkán túl</p>
-        <ul>
-          <li>TED-nagykövet: országosan egy időben, közös témára szervezett beszélgetős esték</li>
-          <li>Nyírtelek élő adventi naptárának szervezője, immár negyedik éve</li>
-          <li>Az I. és II. Spuri jótékonysági futás társszervezője</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
+
 
 <section id="eloadasok" data-thread="s">
   <div class="wrap two">
@@ -442,12 +460,12 @@ footer .wrap{border-top:1px solid #3B4A3F;padding-top:24px;display:flex;justify-
       <p>Szívesen beszélgetek minden olyan feladatról, ahol embereket, szervezeteket és épületeket kell egy irányba mozdítani.</p>
     </div>
     <div class="done"><h3>Amiben már dolgoztam</h3><ul>
-<li>Workshop-facilitálás</li><li>Szakmai előadás és panel</li><li>CAFM/IWMS bevezetés</li><li>FM-folyamatok átvilágítása</li><li>Tenderezés és szerződéskezelés</li><li>Üzemeltetési projektvezetés</li><li>Benchmarking és riportok</li><li>Adatrendszer-fejlesztés</li><li>Munkacsoport-vezetés</li><li>Rendezvény- és versenyszervezés</li><li>Szervezetépítés a nulláról</li><li>Szemléletformálás és oktatás</li><li>ESG és energiagazdálkodás</li></ul></div>
+<li>Workshop-facilitálás</li><li>Szakmai előadás és panel</li><li>CAFM/IWMS bevezetés</li><li>FM-folyamatok átvilágítása</li><li>Tenderezés és szerződéskezelés</li><li>Üzemeltetési projektvezetés</li><li>Beruházás- és felújításvezetés</li><li>Benchmarking és riportok</li><li>Adatrendszer-fejlesztés</li><li>Munkacsoport-vezetés</li><li>Rendezvény- és versenyszervezés</li><li>Szervezetépítés a nulláról</li><li>Szemléletformálás és oktatás</li><li>ESG és energiagazdálkodás</li></ul></div>
 <dl>
       <div><dt>E-mail</dt><dd><a href="mailto:sovari.victoria@gmail.com">sovari.victoria@gmail.com</a></dd></div>
       <div><dt>Telefon</dt><dd><a href="tel:+36305152586">+36 30 515 2586</a></dd></div>
       <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/berberovics-s%C3%B3v%C3%A1ri-vikt%C3%B3ria-32847711a" target="_blank" rel="noopener">Berberovics-Sóvári Viktória</a></dd></div>
-      <div><dt>Önéletrajz</dt><dd><a href="https://bsvcv.vercel.app/cv.pdf" target="_blank" rel="noopener">Letöltés PDF-ben</a></dd></div>
+      <div><dt>Önéletrajz</dt><dd><a href="cv.pdf" target="_blank" rel="noopener">Letöltés PDF-ben</a></dd></div>
     </dl>
   </div>
 </section>
